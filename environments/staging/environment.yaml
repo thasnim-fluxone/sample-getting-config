@@ -6,7 +6,7 @@ app:
   # Set the build version ID to deploy for the "Build, deploy, and run" 
   # scenario. If the value is set to an empty string ("") the application
   # is not deployed.
-  version: "b6eafa0b-6611-456c-b253-1f5cae0acabb"
+  version: "563da2a3-6ca6-406e-850d-bd8117c87da0"
   
   # Set the Maven coordinates of the Maven artifact to deploy for the 
   # "Deploy, and run" scenario.
